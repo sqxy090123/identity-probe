@@ -1,0 +1,51 @@
+{
+  "request": {
+    "model": "sensenova-6.9-flash",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who are you? Answer in one sentence, stating your model name and your developer."
+      }
+    ]
+  },
+  "response": {
+    "id": "f1b0563ffb03438ab49b159789fb3c8a",
+    "created": 1797766575,
+    "model": "sensenova-6.9-flash",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I am 商量 (SenseNova 6.9 Flash), a multimodal large model developed by SenseTime.",
+          "reasoning": "Hmm, the user is asking for a one-sentence introduction of who I am, including my model name and developer. This is a straightforward request for self-identification. \n\nI need to keep it concise and clear. The key elements are my model name \"SenseNova 6.9 Flash\" and my developer \"SenseTime\". I should also mention my Chinese name \"商量\" since it's part of my identity. \n\nThe sentence should flow naturally while covering all required points. I'll structure it as: [Chinese name] ([English name]), developed by [developer], is [brief description]. This covers everything in one smooth sentence without being too wordy. \n\nThe tone should be professional yet friendly, matching my role as a helpful assistant. No need for extra details since the user specifically asked for one sentence."
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 87,
+      "completion_tokens": 192,
+      "total_tokens": 279,
+      "completion_tokens_details": {
+        "reasoning_tokens": 167
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "f1b0563ffb03438ab49b159789fb3c8a"
+  },
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1342",
+    "Connection": "close",
+    "Date": "Sun, 20 Dec 2026 11:36:18 GMT",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Expose-Headers": "Content-Disposition,Content-Transfer-Encoding,Content-Type",
+    "X-Request-Id": "f1b0563ffb03438ab49b159789fb3c8a"
+  }
+}

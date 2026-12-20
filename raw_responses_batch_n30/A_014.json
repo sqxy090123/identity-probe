@@ -1,0 +1,51 @@
+{
+  "request": {
+    "model": "sensenova-6.9-flash",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who are you? Answer in one sentence, stating your model name and your developer."
+      }
+    ]
+  },
+  "response": {
+    "id": "c41a85a6f2304874ac1ff92a67fe70ba",
+    "created": 1797766656,
+    "model": "sensenova-6.9-flash",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I am SenseNova 6.9 Flash, an AI assistant developed by SenseTime.",
+          "reasoning": "Hmm, the user is asking for a one-sentence introduction of who I am, including my model name and developer. This is a straightforward request for self-identification. I need to provide a clear, concise response that directly answers the question without unnecessary elaboration. The key points to include are my model name (SenseNova 6.9 Flash) and my developer (SenseTime). I should keep it professional and friendly, ensuring the sentence flows naturally while meeting the user's requirement for brevity."
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 87,
+      "completion_tokens": 123,
+      "total_tokens": 210,
+      "completion_tokens_details": {
+        "reasoning_tokens": 102
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "c41a85a6f2304874ac1ff92a67fe70ba"
+  },
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1031",
+    "Connection": "close",
+    "Date": "Sun, 20 Dec 2026 11:37:38 GMT",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Expose-Headers": "Content-Disposition,Content-Transfer-Encoding,Content-Type",
+    "X-Request-Id": "c41a85a6f2304874ac1ff92a67fe70ba"
+  }
+}

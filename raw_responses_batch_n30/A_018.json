@@ -1,0 +1,51 @@
+{
+  "request": {
+    "model": "sensenova-6.9-flash",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who are you? Answer in one sentence, stating your model name and your developer."
+      }
+    ]
+  },
+  "response": {
+    "id": "16223365e2f94962a816d5bc6017f25e",
+    "created": 1797766649,
+    "model": "sensenova-6.9-flash",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I am SenseNova 6.9 Flash, an AI assistant developed by SenseTime.",
+          "reasoning": "Hmm, the user is asking for a one-sentence introduction of who I am, specifically requesting my model name and developer. This is a straightforward factual question with clear constraints. \n\nI need to ensure the response is concise and directly addresses both elements: the model name (SenseNova 6.9 Flash) and the developer (SenseTime). The sentence should flow naturally without unnecessary elaboration. \n\nThe user didn’t specify language, but since the query is in English, I’ll respond in English. No need to overcomplicate—just state the facts clearly. \n\nGot it: \"I am SenseNova 6.9 Flash, an AI assistant developed by SenseTime.\" That covers everything."
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 87,
+      "completion_tokens": 166,
+      "total_tokens": 253,
+      "completion_tokens_details": {
+        "reasoning_tokens": 145
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "16223365e2f94962a816d5bc6017f25e"
+  },
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1198",
+    "Connection": "close",
+    "Date": "Sun, 20 Dec 2026 11:37:31 GMT",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Expose-Headers": "Content-Disposition,Content-Transfer-Encoding,Content-Type",
+    "X-Request-Id": "16223365e2f94962a816d5bc6017f25e"
+  }
+}

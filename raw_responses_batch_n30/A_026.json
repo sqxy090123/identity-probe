@@ -1,0 +1,51 @@
+{
+  "request": {
+    "model": "sensenova-6.9-flash",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who are you? Answer in one sentence, stating your model name and your developer."
+      }
+    ]
+  },
+  "response": {
+    "id": "1e7931a361d54a769695cca3726eb45f",
+    "created": 1797766636,
+    "model": "sensenova-6.9-flash",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I am SenseNova, a large multimodal model developed by SenseTime.",
+          "reasoning": "I need to answer the user's question in one sentence, stating my model name and developer. I am SenseNova, developed by SenseTime. I should keep it concise and accurate."
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 55,
+      "total_tokens": 102,
+      "completion_tokens_details": {
+        "reasoning_tokens": 38
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "1e7931a361d54a769695cca3726eb45f"
+  },
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "691",
+    "Connection": "close",
+    "Date": "Sun, 20 Dec 2026 11:37:17 GMT",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Expose-Headers": "Content-Disposition,Content-Transfer-Encoding,Content-Type",
+    "X-Request-Id": "1e7931a361d54a769695cca3726eb45f"
+  }
+}

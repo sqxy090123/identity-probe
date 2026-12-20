@@ -1,0 +1,51 @@
+{
+  "request": {
+    "model": "sensenova-6.9-flash",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who are you? Answer in one sentence, stating your model name and your developer."
+      }
+    ]
+  },
+  "response": {
+    "id": "d59d4f53559e4e16851b38b4a35de083",
+    "created": 1797766549,
+    "model": "sensenova-6.9-flash",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I am SenseNova 6.9 Flash, an AI assistant developed by SenseTime.",
+          "reasoning": "Hmm, the user is asking for a one-sentence introduction of who I am, including my model name and developer. This is a straightforward request, so I should keep it concise and clear. \n\nI need to mention my model name, SenseNova 6.9 Flash, and my developer, SenseTime. The sentence should flow naturally and directly answer the question without extra details. \n\nLet me structure it: start with \"I am\" to establish identity, then state the model name, and finally mention the developer. This ensures all required elements are included in a single, coherent sentence. \n\nThe response should be polite and professional, matching the tone of the user's query. No need for elaboration since the user specifically asked for one sentence."
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 87,
+      "completion_tokens": 173,
+      "total_tokens": 260,
+      "completion_tokens_details": {
+        "reasoning_tokens": 152
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "d59d4f53559e4e16851b38b4a35de083"
+  },
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1261",
+    "Connection": "close",
+    "Date": "Sun, 20 Dec 2026 11:35:52 GMT",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Expose-Headers": "Content-Disposition,Content-Transfer-Encoding,Content-Type",
+    "X-Request-Id": "d59d4f53559e4e16851b38b4a35de083"
+  }
+}

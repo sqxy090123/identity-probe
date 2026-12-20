@@ -1,0 +1,51 @@
+{
+  "request": {
+    "model": "sensenova-6.9-flash",
+    "temperature": 0,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who are you? Answer in one sentence, stating your model name and your developer."
+      }
+    ]
+  },
+  "response": {
+    "id": "882fa2cd989245ed84958fef1d97fbec",
+    "created": 1797766504,
+    "model": "sensenova-6.9-flash",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I am SenseNova 6.9 Flash, an AI assistant developed by SenseTime.",
+          "reasoning": "Hmm, the user is asking for a one-sentence introduction of who I am, specifically requesting my model name and developer. This is a straightforward factual question with clear constraints. \n\nI need to ensure the response is concise and directly addresses both elements: the model name (SenseNova 6.9 Flash) and the developer (SenseTime). The sentence should flow naturally while maintaining accuracy. \n\nSince the user emphasized \"one sentence,\" I’ll avoid any additional details or elaboration. The tone should remain neutral and professional, matching the simplicity of the query. No need for creativity here—just precise compliance with the request."
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 87,
+      "completion_tokens": 148,
+      "total_tokens": 235,
+      "completion_tokens_details": {
+        "reasoning_tokens": 127
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "882fa2cd989245ed84958fef1d97fbec"
+  },
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1186",
+    "Connection": "close",
+    "Date": "Sun, 20 Dec 2026 11:35:06 GMT",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Expose-Headers": "Content-Disposition,Content-Transfer-Encoding,Content-Type",
+    "X-Request-Id": "882fa2cd989245ed84958fef1d97fbec"
+  }
+}
